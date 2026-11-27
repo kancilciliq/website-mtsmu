@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Ilustrasi mushaf Al-Qur'an di atas rehal">
+  <defs>
+    <linearGradient id="n3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe6d2"/>
+      <stop offset="1" stop-color="#d9cbae"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#n3)"/>
+  <circle cx="110" cy="100" r="120" fill="#0e3b31" opacity=".08"/>
+  <circle cx="410" cy="420" r="90" fill="#c2a05f" opacity=".25"/>
+
+  <!-- rehal -->
+  <g fill="#0e3b31">
+    <path d="M150 340l100-50 100 50-14 22-86-42-86 42z"/>
+    <path d="M160 358h180l-8 14H168z"/>
+    <path d="M185 372l-14 86h16l14-86zM315 372l14 86h-16l-14-86z"/>
+  </g>
+
+  <!-- mushaf -->
+  <g transform="translate(250 300)">
+    <path d="M-120-40c30-16 70-16 120 4 50-20 90-20 120-4v80c-30-16-70-16-120 4-50-20-90-20-120-4z" fill="#fffdf8"/>
+    <path d="M0-36v80" stroke="#d9c9a6" stroke-width="2"/>
+    <path d="M-120-40c30-16 70-16 120 4 50-20 90-20 120-4" fill="none" stroke="#c2a05f" stroke-width="2"/>
+    <g stroke="#b9a67c" stroke-width="2.4" opacity=".65" stroke-linecap="round">
+      <path d="M-96-18c34-10 62-8 78 0M-96 4c34-10 62-8 78 0M-96 26c34-10 62-8 78 0"/>
+      <path d="M18-14c20-8 46-10 80 0M18 8c20-8 46-10 80 0M18 30c20-8 46-10 80 0"/>
+    </g>
+  </g>
+
+  <!-- lengkungan dekor -->
+  <path d="M50 450V180c0-80 60-140 140-140" fill="none" stroke="#0e3b31" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M88 450V190c0-58 44-104 102-104" fill="none" stroke="#0e3b31" stroke-opacity=".12" stroke-width="2"/>
+</svg>

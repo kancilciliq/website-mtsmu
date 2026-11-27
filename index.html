@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MTs Miftahul Ulum Sidomulyo</title>
+  <meta name="description" content="Madrasah Tsanawiyah Miftahul Ulum Sidomulyo. Membentuk generasi yang berilmu, berakhlak mulia, dan berprestasi. Akses presensi siswa dan guru secara online." />
+  <meta name="theme-color" content="#0F3D33" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__note">
+        <span class="dot"></span>
+        Penerimaan Peserta Didik Baru 2027/2028 telah dibuka
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScm87_svzFvj0eq0wANkB1HmMU_sZpqVO0iJHInyTLvpxbesw/viewform?usp=sharing&ouid=104766963759137462729">Daftar sekarang</a>
+      </p>
+      <div class="topbar__meta">
+        <a href="mailto:mts.miftahululumsidomulyo1994@gmail.com">mts.miftahululumsidomulyo1994@gmail.com</a>
+        <span aria-hidden="true">•</span>
+        <span>Senin–Sabtu, 07.00–14.00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="#beranda" aria-label="MTs Miftahul Ulum Sidomulyo — beranda">
+        <img src="assets/img/favicon.svg" alt="Logo MTs Miftahul Ulum Sidomulyo" width="48" height="48" />
+        <span class="brand__text">
+          <strong>MTs Miftahul Ulum</strong>
+          <small>Sidomulyo</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="#beranda" class="nav__link is-active">Beranda</a>
+        <a href="#profil" class="nav__link">Profil</a>
+        <a href="#akademik" class="nav__link">Akademik</a>
+        <a href="#kesiswaan" class="nav__link">Kesiswaan</a>
+        <a href="#informasi" class="nav__link">Informasi</a>
+        <a href="#kontak" class="nav__link">Kontak</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--presensi" data-presensi="umum" href="#presensi">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12.5l2.2 2.2L16 9.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="3.5" y="4.5" width="17" height="16" rx="3" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M8 2.8v3.4M16 2.8v3.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          Presensi
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Madrasah Tsanawiyah Miftahul Ulum Sidomulyo</p>
+          <h1 class="hero__title">
+            Berilmu, berakhlak,<br />
+            <em>berprestasi.</em>
+          </h1>
+          <p class="hero__lead">
+            Kami mendampingi setiap siswa tumbuh menjadi pribadi Qur'ani yang
+            percaya diri, berkarakter, dan siap menghadapi masa depan.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#profil">
+              Kenali Madrasah
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" data-presensi="umum" href="#presensi">
+              <span class="pulse" aria-hidden="true"></span>
+              Presensi Online
+            </a>
+          </div>
+
+          <dl class="stats" aria-label="Data singkat madrasah">
+            <div class="stats__item">
+              <dt>Siswa aktif</dt>
+              <dd><span data-stat="siswa">150+</span></dd>
+            </div>
+            <div class="stats__item">
+              <dt>Guru &amp; staf</dt>
+              <dd><span data-stat="guru">28</span></dd>
+            </div>
+            <div class="stats__item">
+              <dt>Ekstrakurikuler</dt>
+              <dd><span data-stat="ekskul">4</span></dd>
+            </div>
+            <div class="stats__item">
+              <dt>Akreditasi</dt>
+              <dd><span data-stat="akreditasi">B</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual reveal" data-delay="120">
+          <figure class="hero__figure">
+            <img src="assets/img/hero.svg" alt="Ilustrasi suasana halaman dan gedung MTs Musidomulyo pada pagi hari" width="900" height="1100" />
+            <figcaption class="hero__caption">
+              <span class="hero__caption-mark">“</span>
+              Belajar dengan hati, tumbuh dengan adab.
+            </figcaption>
+          </figure>
+
+          <div class="float-card">
+            <span class="float-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7" fill="none"/></svg>
+            </span>
+            <div>
+              <strong>Presensi hari ini</strong>
+              <span>Sudah dibuka · 06.00 WIB</span>
+            </div>
+            <a data-presensi="umum" href="#presensi" aria-label="Buka presensi">Masuk</a>
+          </div>
+
+          <span class="hero__seal" aria-hidden="true">
+            <svg viewBox="0 0 100 100">
+              <defs><path id="sealPath" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+              <text><textPath href="#sealPath"> MTS MU SIDOMULYO• SEJAK 1994 • </textPath></text>
+            </svg>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESENSI -->
+    <section class="presensi" id="presensi">
+      <div class="presensi__pattern" aria-hidden="true"></div>
+      <div class="container presensi__inner">
+        <div class="presensi__copy reveal">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>Layanan digital</p>
+          <h2>Presensi, kini dalam<br />satu ketukan.</h2>
+          <p>
+            Catat kehadiran siswa dan guru secara real-time. Terhubung langsung
+            dengan aplikasi presensi madrasah — tanpa antre, tanpa kertas.
+          </p>
+          <ul class="presensi__list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Rekap kehadiran otomatis</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Notifikasi untuk orang tua</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Aman dan hanya untuk warga madrasah</li>
+          </ul>
+        </div>
+
+        <div class="presensi-card reveal" data-delay="100">
+          <span class="presensi-card__badge">Portal Presensi</span>
+          <h3>Pilih akses Anda</h3>
+          <p class="presensi-card__sub">Gunakan akun yang diberikan oleh madrasah.</p>
+
+          <a class="akses" data-presensi="siswa" href="#presensi">
+            <span class="akses__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 12.5a4 4 0 100-8 4 4 0 000 8z" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="M4.5 20c.9-3.6 3.9-5.5 7.5-5.5s6.6 1.9 7.5 5.5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg>
+            </span>
+            <span class="akses__text"><strong>Presensi Siswa</strong><small>Masuk dengan akun anda</small></span>
+            <svg class="akses__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+
+          <!-- <a class="akses" data-presensi="guru" href="#presensi">
+            <span class="akses__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3.5 8.5L12 4l8.5 4.5L12 13 3.5 8.5z" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round"/><path d="M7 11v5c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5v-5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg>
+            </span>
+            <span class="akses__text"><strong>Presensi Guru</strong><small>Masuk dengan akun guru</small></span>
+            <svg class="akses__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a> -->
+
+          <p class="presensi-card__help">
+            Butuh bantuan? <a href="#kontak">Hubungi operator madrasah</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFIL -->
+    <section class="section" id="profil">
+      <div class="container profil__inner">
+        <div class="profil__visual reveal">
+          <div class="profil__img-wrap">
+            <img src="assets/img/profil.svg" alt="Ilustrasi buku dan bintang geometri sebagai lambang ilmu" width="800" height="960" loading="lazy" />
+          </div>
+          <div class="profil__quote">
+            <p>“Pendidikan yang baik menumbuhkan ilmu, adab, dan keberanian untuk bermanfaat.”</p>
+            <span>— Kepala MTs Miftahul Ulum Sidomulyo</span>
+          </div>
+        </div>
+
+        <div class="profil__copy reveal" data-delay="100">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Tentang kami</p>
+          <h2 class="section__title">Madrasah yang tumbuh bersama siswa.</h2>
+          <p class="section__lead">
+            MTs Miftahul Ulum Sidomulyo memadukan kurikulum nasional dengan nilai-nilai
+            keislaman. Kami percaya bahwa prestasi lahir dari lingkungan yang
+            hangat, tertib, dan menyenangkan.
+          </p>
+
+          <div class="pillars">
+            <article class="pillar">
+              <span class="pillar__num">01</span>
+              <div>
+                <h3>Visi</h3>
+                <p>Terwujudnya lulusan yang berilmu, cerdas, dan berpedoman pada iman dan taqwa.</p>
+              </div>
+            </article>
+            <article class="pillar">
+              <span class="pillar__num">02</span>
+              <div>
+                <h3>Misi</h3>
+                <p>Menyelenggarakan proses pembelajaran yang bermutu untuk menumbuhkan penguasaan ilmu pengetahuan, teknologi, dan budaya literasi yang kuat.</p>
+              </div>
+            </article>
+            <article class="pillar">
+              <span class="pillar__num">03</span>
+              <div>
+                <h3>Nilai</h3>
+                <p>Jujur, disiplin, santun, gotong royong, dan cinta ilmu.</p>
+              </div>
+            </article>
+          </div>
+
+          <a class="link-arrow" href="#akademik">
+            Lihat program akademik
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AKADEMIK -->
+    <section class="section section--tint" id="akademik">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>Akademik</p>
+            <h2 class="section__title">Bekal untuk masa depan.</h2>
+          </div>
+          <p class="section__head-note">
+            Program yang seimbang antara ilmu pengetahuan, teknologi, dan
+            pembentukan karakter.
+          </p>
+        </div>
+
+        <div class="programs">
+          <article class="program reveal">
+            <span class="program__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5.5C6 4.5 8.5 4.5 12 6c3.5-1.5 6-1.5 8-.5v13c-2-1-4.5-1-8 .5-3.5-1.5-6-1.5-8-.5v-13z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/><path d="M12 6v13" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Kurikulum Merdeka</h3>
+            <p>Pembelajaran berdiferensiasi yang memberi ruang bagi setiap gaya belajar siswa.</p>
+            <span class="program__tag">Kelas VII–IX</span>
+          </article>
+
+          <article class="program reveal" data-delay="80">
+            <span class="program__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.4 9.8l6-.8L12 3.5z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Tahfidz &amp; Al-Qur'an</h3>
+            <p>Program hafalan bertahap dengan pendampingan halaqah dan muraja'ah rutin.</p>
+            <span class="program__tag">Juz 30</span>
+          </article>
+
+          <article class="program reveal" data-delay="160">
+            <span class="program__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 3.5h6M12 3.5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 8.5h10v3a5 5 0 01-10 0v-3z" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M9 20.5h6M12 16.5v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Sains &amp; Teknologi</h3>
+            <p>Pembiasaan berpikir ilmiah, eksperimen, dan literasi digital yang bertanggung jawab.</p>
+            <span class="program__tag">Lab &amp; proyek</span>
+          </article>
+
+          <article class="program reveal" data-delay="240">
+            <span class="program__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19.5V6.5A2 2 0 016 4.5h12a2 2 0 012 2v13" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 19.5h16M8 9h8M8 13h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Bahasa &amp; Literasi</h3>
+            <p>Penguatan bahasa Indonesia, Arab, dan Inggris melalui kebiasaan membaca dan berpidato.</p>
+            <span class="program__tag">3 bahasa</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KESISWAAN -->
+    <section class="section" id="kesiswaan">
+      <div class="container kesiswaan__inner">
+        <div class="kesiswaan__copy reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Kesiswaan</p>
+          <h2 class="section__title">Ruang untuk menemukan diri.</h2>
+          <p class="section__lead">
+            Dari pramuka hingga tim voli, setiap siswa punya tempat untuk
+            mencoba, berkarya, dan bertumbuh bersama teman.
+          </p>
+          <div class="chips">
+            <span>Pramuka</span><span>Voli</span><span>Pencak Silat</span>
+            <span>Pidato</span><span>Kaligrafi</span><span>Hadrah</span>
+          </div>
+        </div>
+
+        <div class="agenda-card reveal" data-delay="100">
+          <div class="agenda-card__head">
+            <h3>Prestasi terbaru</h3>
+            <a href="#informasi">Semua berita</a>
+          </div>
+          <ul class="agenda-list">
+            <li>
+              <span class="agenda-list__date"><b>12</b>Nov</span>
+              <div>
+                <strong>Juara 2 Lomba Cerdas Cermat</strong>
+                <span>Tingkat kecamatan · Tim siswa kelas VIII</span>
+              </div>
+            </li>
+            <li>
+              <span class="agenda-list__date"><b>28</b>Okt</span>
+              <div>
+                <strong>Festival Hadrah Antar Madrasah</strong>
+                <span>Penampilan terbaik kategori grup</span>
+              </div>
+            </li>
+            <li>
+              <span class="agenda-list__date"><b>17</b>Okt</span>
+              <div>
+                <strong>Olimpiade Sains Madrasah</strong>
+                <span>Medali perunggu bidang IPA</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFORMASI -->
+    <section class="section section--tint" id="informasi">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>Informasi</p>
+            <h2 class="section__title">Kabar dari madrasah.</h2>
+          </div>
+          <a class="link-arrow" href="#informasi">Semua berita
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="news">
+          <article class="news__feature reveal">
+            <a href="#informasi." class="news__feature-link">
+              <div class="news__img">
+                <img src="assets/img/berita-1.svg" alt="Ilustrasi siswa mengerjakan proyek belajar kelompok" loading="lazy" width="900" height="600" />
+                <span class="news__tag">Kegiatan</span>
+              </div>
+              <div class="news__body">
+                <time datetime="2026-11-18">18 November 2026</time>
+                <h3>Belajar Bermakna: Proyek Kelas IX dalam Pekan Literasi</h3>
+                <p>Siswa mempresentasikan hasil proyek literasi dan riset mini tentang lingkungan sekitar madrasah.</p>
+              </div>
+            </a>
+          </article>
+
+          <div class="news__list">
+            <article class="news__item reveal" data-delay="80">
+              <a href="#informasi">
+                <div class="news__thumb"><img src="assets/img/berita-2.svg" alt="Ilustrasi barisan siswa di halaman madrasah" loading="lazy" width="500" height="500" /></div>
+                <div>
+                  <time datetime="2026-11-10">10 November 2026</time>
+                  <h3>Peringatan Hari Pahlawan dan Launching Program Adab</h3>
+                </div>
+              </a>
+            </article>
+            <article class="news__item reveal" data-delay="140">
+              <a href="#informasi">
+                <div class="news__thumb"><img src="assets/img/berita-3.svg" alt="Ilustrasi mushaf Al-Qur'an di atas rehal" loading="lazy" width="500" height="500" /></div>
+                <div>
+                  <time datetime="2026-11-03">3 November 2026</time>
+                  <h3>Wisuda Tahfidz Juz 30 Angkatan Kesembilan</h3>
+                </div>
+              </a>
+            </article>
+            <article class="news__item reveal" data-delay="200">
+              <a href="#informasi">
+                <div class="news__thumb"><img src="assets/img/berita-4.svg" alt="Ilustrasi kemah pramuka saat senja" loading="lazy" width="500" height="500" /></div>
+                <div>
+                  <time datetime="2026-10-25">25 Oktober 2026</time>
+                  <h3>Kemah Bakti Pramuka: Belajar Mandiri dan Peduli</h3>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PPDB -->
+    <section class="ppdb" id="ppdb">
+      <div class="container ppdb__inner reveal">
+        <div>
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>PPDB 2027/2028</p>
+          <h2>Mulai langkah pertama<br />di madrasah kami.</h2>
+          <p>Pendaftaran gelombang pertama dibuka hingga 30 Juni 2027. Kuota terbatas.</p>
+        </div>
+        <div class="ppdb__actions">
+          <a class="btn btn--gold" href="#kontak">
+            Daftar sekarang
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--outline-light" href="#kontak">Tanya admin</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="kontak">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#beranda">
+          <img src="assets/img/favicon.svg" alt="Logo MTs Miftahul Ulum Sidomulyo" width="48" height="48" />
+          <span class="brand__text">
+            <strong>MTs Miftahul Ulum</strong>
+            <small>Sidomulyo</small>
+          </span>
+        </a>
+        <p>Membentuk generasi yang berilmu, berakhlak mulia, dan berdaya saing.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Tautan cepat">
+        <h3>Tautan</h3>
+        <a href="#profil">Profil madrasah</a>
+        <a href="#akademik">Program akademik</a>
+        <a href="#kesiswaan">Kesiswaan</a>
+        <a href="#informasi">Berita &amp; agenda</a>
+        <a href="#ppdb">PPDB</a>
+      </nav>
+
+      <div class="footer__col">
+        <h3>Layanan</h3>
+        <a data-presensi="siswa" href="#presensi">Presensi siswa</a>
+        <a data-presensi="guru" href="#presensi">Presensi guru</a>
+        <a href="#kontak">E-learning</a>
+        <a href="#kontak">Perpustakaan</a>
+        <a href="#kontak">Bantuan</a>
+      </div>
+
+      <div class="footer__col footer__contact">
+        <h3>Hubungi kami</h3>
+        <p>MTs Miftahul Ulum Sidomulyo</p>
+        <p>Jl. Raya Sidomulyo, Desa Tambakasri, Kecamatan Sumbermanjing Wetan, Kabupaten Malang, Jawa Timur 65176</p>
+        <a href="mailto:mts.miftahululumsidomulyo1994@gmail.com">mts.miftahululumsidomulyo1994@gmail.com</a>
+        <a href="https://wa.me/6281230537425">+62 812-3053-7425</a>
+        <p class="footer__hours">Senin–Sabtu · 07.00–14.00 WIB</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span data-tahun>2026</span> MTs Miftahul Ulum Sidomulyo. Seluruh hak cipta dilindungi.</p>
+      <div class="footer__legal">
+        <a href="#kontak">Kebijakan privasi</a>
+        <a href="https://wa.me/6282132599037">@kancilciliq</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

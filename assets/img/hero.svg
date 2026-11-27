@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="Ilustrasi suasana madrasah pada pagi hari" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c6050"/>
+      <stop offset=".55" stop-color="#12483d"/>
+      <stop offset="1" stop-color="#082822"/>
+    </linearGradient>
+    <linearGradient id="sundisc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3c88f"/>
+      <stop offset="1" stop-color="#c2a05f"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e3b31"/>
+      <stop offset="1" stop-color="#061f1a"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.055"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1100" fill="url(#sky)"/>
+
+  <!-- Lingkaran tipis dekoratif -->
+  <circle cx="620" cy="320" r="176" fill="none" stroke="#ecdfc4" stroke-opacity=".16"/>
+  <circle cx="620" cy="320" r="224" fill="none" stroke="#ecdfc4" stroke-opacity=".09"/>
+
+  <!-- Matahari pagi -->
+  <circle cx="620" cy="320" r="118" fill="url(#sundisc)"/>
+
+  <!-- Bukit jauh -->
+  <path d="M0 660c100-58 180-44 270 6 100 56 196 48 282-10 76-52 140-60 196-28 56 32 106 36 152 18v140H0z" fill="#0f4a3d" opacity=".85"/>
+  <path d="M0 716c120-50 218-32 316 14 104 50 196 36 282-12 68-40 122-42 164-18 50 28 92 30 138 8v120H0z" fill="#0c3d33"/>
+
+  <!-- Gedung madrasah -->
+  <g>
+    <rect x="180" y="770" width="540" height="260" fill="#efe6d2"/>
+    <rect x="180" y="758" width="540" height="16" fill="#d9c9a6"/>
+    <path d="M414 758c0-48 22-74 36-84 14 10 36 36 36 84z" fill="#c2a05f"/>
+    <path d="M450 668v-18" stroke="#c2a05f" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#123f35">
+      <path d="M226 1030V900c0-34 27-61 61-61s61 27 61 61v130z"/>
+      <path d="M352 1030V900c0-34 27-61 61-61s61 27 61 61v130z"/>
+      <path d="M478 1030V900c0-34 27-61 61-61s61 27 61 61v130z"/>
+      <path d="M604 1030V900c0-34 27-61 61-61s61 27 61 61v130z"/>
+    </g>
+    <g stroke="#c2a05f" stroke-opacity=".5" fill="none" stroke-width="2">
+      <path d="M250 1030V904c0-20 16-36 37-36s37 16 37 36v126"/>
+      <path d="M376 1030V904c0-20 16-36 37-36s37 16 37 36v126"/>
+      <path d="M502 1030V904c0-20 16-36 37-36s37 16 37 36v126"/>
+      <path d="M628 1030V904c0-20 16-36 37-36s37 16 37 36v126"/>
+    </g>
+    <path d="M180 770h540" stroke="#0a2f28" stroke-width="2" opacity=".22"/>
+  </g>
+
+  <!-- Pepohonan -->
+  <g fill="#072a23">
+    <path d="M128 1040V872c0-10 8-18 18-18s18 8 18 18v168z"/>
+    <path d="M146 874c-46-6-70-36-66-72 32-4 60 16 66 46 6-36 36-58 70-52 2 36-26 68-70 78z"/>
+    <path d="M760 1040V894c0-9 7-16 16-16s16 7 16 16v146z"/>
+    <path d="M776 896c-42-4-64-32-60-64 28-4 54 14 60 42 6-32 32-52 62-46 2 32-24 60-62 68z"/>
+  </g>
+
+  <!-- Tanah -->
+  <path d="M0 1000h900v100H0z" fill="url(#ground)"/>
+  <path d="M0 1000c130-20 240-12 370 4 130 16 250 14 380-4 60-8 110-8 150 0v100H0z" fill="#0a2f28"/>
+
+  <!-- Siswa berjalan -->
+  <g fill="#061f1a">
+    <g transform="translate(340 940)">
+      <circle cx="0" cy="0" r="12"/>
+      <path d="M-12 17h24l-3 56h-18z"/>
+      <path d="M-9 73l-5 36M10 73l7 36" stroke="#061f1a" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(396 958)">
+      <circle cx="0" cy="0" r="10"/>
+      <path d="M-10 14h20l-2 46h-16z"/>
+      <path d="M-7 60l-4 30M8 60l5 30" stroke="#061f1a" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Semak depan -->
+  <g fill="#0a312a">
+    <circle cx="160" cy="1012" r="28"/><circle cx="196" cy="1016" r="20"/>
+    <circle cx="712" cy="1012" r="32"/><circle cx="676" cy="1016" r="20"/>
+  </g>
+
+  <!-- Tekstur -->
+  <rect width="900" height="1100" filter="url(#grain)"/>
+</svg>

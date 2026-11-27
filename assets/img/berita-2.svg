@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Ilustrasi barisan siswa dan gedung madrasah">
+  <defs>
+    <linearGradient id="n2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17594a"/>
+      <stop offset="1" stop-color="#0a2f28"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#n2)"/>
+  <circle cx="380" cy="110" r="70" fill="#c2a05f" opacity=".85"/>
+
+  <!-- lengkungan -->
+  <g stroke="#ecdfc4" stroke-opacity=".25" fill="none">
+    <path d="M60 400V210c0-70 50-120 120-120s120 50 120 120v190"/>
+    <path d="M110 400V220c0-45 30-75 70-75s70 30 70 75v180"/>
+  </g>
+
+  <!-- gedung -->
+  <g fill="#efe6d2">
+    <rect x="240" y="290" width="200" height="110"/>
+    <path d="M330 290c0-28 10-44 20-50 10 6 20 22 20 50z" fill="#c2a05f"/>
+  </g>
+  <g fill="#123f35">
+    <path d="M262 400v-58c0-16 13-29 29-29s29 13 29 29v58z"/>
+    <path d="M340 400v-58c0-16 13-29 29-29s29 13 29 29v58z"/>
+    <path d="M418 400v-58c0-16 13-29 29-29s29 13 29 29v58z"/>
+  </g>
+
+  <!-- barisan siswa -->
+  <g fill="#07251f">
+    <g transform="translate(120 330)"><circle r="13"/><path d="M-13 20h26l-3 56h-20z"/></g>
+    <g transform="translate(170 340)"><circle r="12"/><path d="M-12 18h24l-3 52h-18z"/></g>
+    <g transform="translate(218 350)"><circle r="11"/><path d="M-11 17h22l-3 48h-16z"/></g>
+    <g transform="translate(264 358)"><circle r="10"/><path d="M-10 16h20l-3 44h-14z"/></g>
+  </g>
+
+  <rect y="440" width="500" height="60" fill="#07251f"/>
+</svg>

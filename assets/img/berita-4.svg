@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Ilustrasi kemah pramuka saat senja">
+  <defs>
+    <linearGradient id="n4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c4a44"/>
+      <stop offset=".55" stop-color="#173c34"/>
+      <stop offset="1" stop-color="#08251f"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#n4)"/>
+  <circle cx="380" cy="110" r="42" fill="#ecdfc4" opacity=".9"/>
+  <circle cx="364" cy="98" r="40" fill="#22483f"/>
+
+  <!-- bintang -->
+  <g fill="#ecdfc4" opacity=".55">
+    <circle cx="90" cy="70" r="2"/><circle cx="170" cy="120" r="1.6"/>
+    <circle cx="260" cy="60" r="1.8"/><circle cx="450" cy="200" r="1.6"/>
+    <circle cx="120" cy="180" r="1.4"/>
+  </g>
+
+  <!-- pohon -->
+  <g fill="#061f1a">
+    <path d="M70 420V330c0-8 6-14 14-14s14 6 14 14v90z"/>
+    <path d="M84 330c-34-4-52-26-48-52 24-2 44 12 48 34 4-26 26-42 50-36 2 26-18 48-50 54z"/>
+    <path d="M430 430V350c0-7 5-12 12-12s12 5 12 12v80z"/>
+  </g>
+
+  <!-- tenda -->
+  <g>
+    <path d="M150 420l60-120 60 120z" fill="#c2a05f"/>
+    <path d="M210 300l-22 120h44z" fill="#0a2f28"/>
+    <path d="M320 430l44-88 44 88z" fill="#ecdfc4" opacity=".85"/>
+    <path d="M364 342l-16 88h32z" fill="#123f35"/>
+  </g>
+
+  <!-- api unggun -->
+  <g transform="translate(255 440)">
+    <path d="M0-40c16 12 24 24 24 36a24 24 0 11-48 0c0-12 8-24 24-36z" fill="#d9a34f"/>
+    <path d="M0-16c8 8 12 14 12 22a12 12 0 11-24 0c0-8 4-14 12-22z" fill="#f2d79a"/>
+    <path d="M-34 18l68 10M34 18l-68 10" stroke="#3c2a16" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <rect y="460" width="500" height="40" fill="#051c17"/>
+</svg>

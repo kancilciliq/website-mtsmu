@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" role="img" aria-label="Ilustrasi lengkungan mihrab dengan lampu dan bintang geometri">
+  <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#164e41"/>
+      <stop offset="1" stop-color="#08251f"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6cd93" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#c2a05f" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="pgrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+    <pattern id="lattice" width="80" height="80" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0h80v80H0z" fill="none" stroke="#c2a05f" stroke-opacity=".22"/>
+      <path d="M40 0v80M0 40h80" stroke="#c2a05f" stroke-opacity=".12"/>
+      <circle cx="40" cy="40" r="3" fill="#c2a05f" fill-opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="960" fill="url(#pg)"/>
+
+  <!-- Lingkaran dekor -->
+  <circle cx="640" cy="170" r="150" fill="none" stroke="#ecdfc4" stroke-opacity=".12"/>
+  <circle cx="640" cy="170" r="108" fill="none" stroke="#ecdfc4" stroke-opacity=".08"/>
+  <circle cx="150" cy="820" r="130" fill="none" stroke="#ecdfc4" stroke-opacity=".08"/>
+
+  <!-- Lengkungan mihrab -->
+  <path d="M170 860V420c0-127 103-230 230-230s230 103 230 230v440z" fill="#0a2f28" stroke="#c2a05f" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M208 860V428c0-106 86-192 192-192s192 86 192 192v432z" fill="url(#lattice)"/>
+
+  <!-- Cahaya lampu -->
+  <ellipse cx="400" cy="700" rx="170" ry="130" fill="url(#glow)" opacity=".22"/>
+
+  <!-- Lampu gantung -->
+  <g>
+    <path d="M400 232v96" stroke="#c2a05f" stroke-width="2"/>
+    <path d="M372 328h56l-10 22h-36z" fill="#c2a05f"/>
+    <path d="M400 350c30 0 52 26 52 58s-22 58-52 58-52-26-52-58 22-58 52-58z" fill="none" stroke="#e6cd93" stroke-width="2"/>
+    <path d="M374 372c10 34 42 54 78 50-8 24-28 40-52 40-30 0-52-24-52-56 0-14 9-27 26-34z" fill="#c2a05f" opacity=".55"/>
+    <circle cx="400" cy="470" r="5" fill="#e6cd93"/>
+  </g>
+
+  <!-- Bintang geometri -->
+  <g transform="translate(400 600)" fill="none" stroke="#e6cd93" stroke-opacity=".65" stroke-width="1.6">
+    <path d="M0-58l17 36 39-6-20 34 20 34-39-6L0 92l-17-36-39 6 20-34-20-34 39 6z"/>
+    <circle r="20"/>
+  </g>
+
+  <!-- Rak buku bawah -->
+  <g>
+    <path d="M250 812h300v14H250z" fill="#c2a05f" opacity=".8"/>
+    <rect x="278" y="756" width="26" height="56" fill="#efe6d2"/>
+    <rect x="308" y="768" width="26" height="44" fill="#d9c9a6"/>
+    <rect x="338" y="748" width="26" height="64" fill="#efe6d2" transform="rotate(-8 338 790)"/>
+    <rect x="452" y="762" width="26" height="50" fill="#d9c9a6"/>
+    <rect x="482" y="752" width="26" height="60" fill="#efe6d2" transform="rotate(6 482 790)"/>
+    <path d="M258 826h284v10H258z" fill="#07251f"/>
+  </g>
+
+  <rect width="800" height="960" filter="url(#pgrain)"/>
+</svg>
